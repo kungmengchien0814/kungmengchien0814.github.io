@@ -10,7 +10,7 @@
     const T = {
         zh: {
             items: (n) => `${n} 項佐證`,
-            kind: { cert: "證明", photo: "照片", fig: "研究圖表", doc: "文件" },
+            kind: { cert: "證明", photo: "照片", fig: "研究圖表", doc: "文件", work: "作品" },
             close: "關閉",
             prev: "上一張",
             next: "下一張",
@@ -27,7 +27,7 @@
         },
         en: {
             items: (n) => `${n} item${n > 1 ? "s" : ""}`,
-            kind: { cert: "Certificate", photo: "Photo", fig: "Figure", doc: "Document" },
+            kind: { cert: "Certificate", photo: "Photo", fig: "Figure", doc: "Document", work: "Work" },
             close: "Close",
             prev: "Previous",
             next: "Next",
