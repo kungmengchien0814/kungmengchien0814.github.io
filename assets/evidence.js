@@ -151,7 +151,7 @@ window.EV = {
     },
     fixture: {
         title: { zh: "AEM-25 單電池水電解測試治具", en: "AEM-25 Single-Cell Electrolysis Test Fixture" },
-        meta: { zh: "自行設計，Rev. D（2026 年 11 月），已送廠詢價、尚未加工", en: "Own design, Rev. D (November 2026); out for machining quotes, not yet made" },
+        meta: { zh: "自行設計，Rev. D（2026 年 11 月），設計完成、尚未加工", en: "Own design, Rev. D (November 2026); designed, not yet machined" },
         body: {
             zh: ["自行設計的 25 cm²（50 × 50 mm）AEM 水電解單電池測試治具，在 1 M KOH、60 °C 下測一片 MEA，共 13 個零件群組。PTL 的壓縮量由墊片決定，電流從流道板銑出的極耳導出，一片 PEEK 把 KOH 和鋁端板隔開。", "實習之後，我設計治具與流道時會多考慮加工、組裝與現場量測的可行性。"],
             en: ["A 25 cm² (50 × 50 mm) single-cell test fixture for AEM water electrolysis that tests one MEA in 1 M KOH at 60 °C, with 13 part groups. Gaskets set the PTL compression, current leaves through tabs machined into the flow plates, and a PEEK sheet keeps KOH away from the aluminium end plates.", "Since my internship I design fixtures and channels with machining, assembly and on-site measurement in mind."]
