@@ -1,6 +1,6 @@
 /* Evidence shown in the side panel. Each row on the page links here with data-ev="<id>".
    items: [image name in assets/ev/, kind, caption {zh, en}]
-   kind: cert = certificate or award, photo = photo, fig = research figure, doc = document or slide */
+   kind: cert = certificate or award, photo = photo, fig = research figure, doc = document or slide, work = my own contest entry */
 window.EV = {
     acra2026: {
         title: { zh: "Flow-Field Optimization of an Anion-Exchange-Membrane Water Electrolyzer Cell", en: "Flow-Field Optimization of an Anion-Exchange-Membrane Water Electrolyzer Cell" },
@@ -120,7 +120,7 @@ window.EV = {
         },
         items: [
             ["slogan-award", "cert", { zh: "獎狀", en: "Certificate" }],
-            ["slogan-poster", "fig", { zh: "得獎標語海報", en: "Poster of the winning slogan" }],
+            ["slogan-poster", "work", { zh: "得獎標語海報", en: "Poster of the winning slogan" }],
             ["slogan-photo", "photo", { zh: "領獎合照（師長名牌已遮蔽）", en: "At the award presentation (staff name tag hidden)" }]
         ]
     },
@@ -133,7 +133,7 @@ window.EV = {
         },
         items: [
             ["traffic-award", "cert", { zh: "獎狀", en: "Certificate" }],
-            ["traffic-card", "fig", { zh: "得獎圖卡", en: "The winning card" }],
+            ["traffic-card", "work", { zh: "得獎圖卡", en: "The winning card" }],
             ["traffic-photo", "photo", { zh: "領獎合照（師長名牌已遮蔽）", en: "At the award presentation (staff name tag hidden)" }]
         ]
     },
